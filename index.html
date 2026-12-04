@@ -123,60 +123,6 @@
     <!-- Rejoignez-nous -->
     <section id="rejoindre" class="section">
       <h2 class="section-title">Rejoignez-nous</h2>
-      <p class="lead">
-        Adhérez à l'association DINCCA (Défense des Intérêts de Neuilly-sous-Clermont
-        et des Communes Alentour) et soutenez la défense de notre paysage, de notre qualité de vie,
-        de l'agriculture et de la biodiversité.
-      </p>
-
-      <div class="join">
-        <!-- Envoi via FormSubmit : la 1re fois, un mail de confirmation arrive sur l'adresse ci-dessous, il faut cliquer sur le lien pour activer le formulaire. -->
-        <form class="card join-form" action="https://formsubmit.co/nondatacenter60rantigny@gmail.com" method="POST">
-          <input type="hidden" name="_subject" value="Nouvelle adhésion DINCCA via le site">
-          <input type="hidden" name="_template" value="table">
-          <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-
-          <h3>Bulletin d'adhésion</h3>
-          <p class="fee">Cotisation annuelle&nbsp;: <strong>30&nbsp;€</strong></p>
-
-          <div class="row">
-            <label>Nom<input type="text" name="Nom" autocomplete="family-name" required></label>
-            <label>Prénom<input type="text" name="Prénom" autocomplete="given-name" required></label>
-          </div>
-          <label>Adresse<input type="text" name="Adresse" autocomplete="street-address" required></label>
-          <div class="row">
-            <label>Code postal<input type="text" name="Code postal" autocomplete="postal-code" inputmode="numeric" required></label>
-            <label>Ville<input type="text" name="Ville" autocomplete="address-level2" required></label>
-          </div>
-          <div class="row">
-            <label>Email<input type="email" name="Email" autocomplete="email" required></label>
-            <label>Téléphone<input type="tel" name="Téléphone" autocomplete="tel"></label>
-          </div>
-
-          <label>Montant du règlement (€)<input type="number" name="Montant (€)" min="30" step="1" value="30" required></label>
-
-          <fieldset>
-            <legend>Mode de règlement</legend>
-            <label class="choice"><input type="radio" name="Mode de règlement" value="Espèces" required> Espèces</label>
-            <label class="choice"><input type="radio" name="Mode de règlement" value="Chèque"> Chèque</label>
-            <label class="choice"><input type="radio" name="Mode de règlement" value="Virement"> Virement</label>
-          </fieldset>
-
-          <label class="choice"><input type="checkbox" name="Adhésion" value="Je soutiens l'association DINCCA et j'adhère" required> Je soutiens l'association DINCCA et j'adhère.</label>
-          <label class="choice small-print"><input type="checkbox" name="Consentement" value="Oui" required> J'accepte que ces informations soient utilisées uniquement pour gérer mon adhésion et me tenir informé(e) des actions de l'association.</label>
-
-          <button class="btn" type="submit">Envoyer mon adhésion</button>
-        </form>
-
-        <aside class="card join-info">
-          <h3>Régler sa cotisation</h3>
-          <p><strong>Chèque</strong> à l'ordre de&nbsp;: Défense des Intérêts de Neuilly-sous-Clermont et des communes alentour (DINCCA)</p>
-          <p><strong>Virement</strong>&nbsp;:<br><span class="iban">FR76 1027 8026 3200 0220 6670 233</span></p>
-          <p><strong>Chèque ou espèces à adresser à&nbsp;:</strong><br>
-            DINCCA<br>231 rue de la Commanderie<br>60290 Neuilly-sous-Clermont</p>
-          <a class="btn btn--outline" href="bulletin-adhesion-dincca.pdf" download>Tract + bulletin PDF</a>
-        </aside>
-      </div>
 
       {% include contenus.html onglet="rejoindre" %}
     </section>

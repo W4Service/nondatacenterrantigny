@@ -112,7 +112,6 @@ Puis **Save**.
 Certaines parties sont fixes et se modifient dans le code : demandez à W4S.
 - les onglets du menu (en ajouter, en retirer ou les renommer) ;
 - la carte de la pétition et son QR code ;
-- le formulaire d'adhésion et l'encadré « Régler sa cotisation » ;
 - les liens des réseaux sociaux et l'adresse email de contact ;
 - le haut de la page (logo, « IA pas besoin ! ») et les couleurs.
 
