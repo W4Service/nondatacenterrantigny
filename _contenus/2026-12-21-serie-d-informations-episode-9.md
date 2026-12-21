@@ -1,5 +1,5 @@
 ---
-title: Série d'informations - Episode 9
+title: Série d'informations - Episodes 9 et 10
 onglet: suivi
 date: 2026-12-21
 masquer: false
